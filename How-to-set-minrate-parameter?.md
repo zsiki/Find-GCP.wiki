@@ -1,0 +1,3 @@
+If the image resolution is large you probably have to change --minrate parameter in the command line. You should measure the size of one of the markers on an image.
+Let suppose in this example the 4x4 ArUco marker is ~33x37 pixels on the image, so its perimeter is ~138 pixels.
+The larger size (width) of the image is 5472, so the --minrate parameter should be perimeter over the larger image size e.g. 138 / 5472 = ~ 0.02.
